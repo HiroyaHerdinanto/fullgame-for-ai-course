@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="bladeGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="70%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(64, 64)">
+    <circle r="56" fill="url(#bladeGrad)" stroke="#1e293b" stroke-width="3"/>
+    
+    <path d="M 0,-64 L 12,-50 L -12,-50 Z" fill="#475569" stroke="#1e293b" stroke-width="1" transform="rotate(0)"/>
+    <path d="M 0,-64 L 12,-50 L -12,-50 Z" fill="#475569" stroke="#1e293b" stroke-width="1" transform="rotate(45)"/>
+    <path d="M 0,-64 L 12,-50 L -12,-50 Z" fill="#475569" stroke="#1e293b" stroke-width="1" transform="rotate(90)"/>
+    <path d="M 0,-64 L 12,-50 L -12,-50 Z" fill="#475569" stroke="#1e293b" stroke-width="1" transform="rotate(135)"/>
+    <path d="M 0,-64 L 12,-50 L -12,-50 Z" fill="#475569" stroke="#1e293b" stroke-width="1" transform="rotate(180)"/>
+    <path d="M 0,-64 L 12,-50 L -12,-50 Z" fill="#475569" stroke="#1e293b" stroke-width="1" transform="rotate(225)"/>
+    <path d="M 0,-64 L 12,-50 L -12,-50 Z" fill="#475569" stroke="#1e293b" stroke-width="1" transform="rotate(270)"/>
+    <path d="M 0,-64 L 12,-50 L -12,-50 Z" fill="#475569" stroke="#1e293b" stroke-width="1" transform="rotate(315)"/>
+
+    <circle r="42" fill="none" stroke="#334155" stroke-width="3" stroke-dasharray="10 6"/>
+    
+    <circle r="14" fill="#0f172a" stroke="#64748b" stroke-width="4"/>
+    <circle r="4" fill="#cbd5e0"/>
+  </g>
+</svg>
