@@ -1,10 +1,18 @@
 extends CharacterBody2D
 
 @export var speed: float = 300.0
+@export var rotation_speed: float = 12.0
 var is_dead: bool = false
 var is_transitioning: bool = false
 
-func _physics_process(_delta: float) -> void:
+@onready var anim_sprite: AnimatedSprite2D = $AnimatedSprite2D
+
+func _ready() -> void:
+	anim_sprite.play("walk")
+	anim_sprite.stop()
+	anim_sprite.frame = 0
+
+func _physics_process(delta: float) -> void:
 	if is_dead or is_transitioning:
 		return
 		
@@ -20,7 +28,17 @@ func _physics_process(_delta: float) -> void:
 		input_vector.y -= 1
 	
 	input_vector = input_vector.normalized()
-	print(input_vector)
+	
+	if input_vector.length() > 0:
+		var target_angle = input_vector.angle()
+		rotation = lerp_angle(rotation, target_angle, delta * rotation_speed)
+		
+		if anim_sprite.animation != "walk" or not anim_sprite.is_playing():
+			anim_sprite.play("walk")
+	else:
+		anim_sprite.stop()
+		anim_sprite.frame = 0
+	
 	velocity = input_vector * speed
 	move_and_slide()
 	
@@ -33,10 +51,9 @@ func _physics_process(_delta: float) -> void:
 		
 		var path = get_tree().current_scene.scene_file_path
 		var sname = get_tree().current_scene.name
-		print("transisi dari scene ", path)
+		
 		if path.ends_with("level_1.tscn") or sname == "Level1":
 			get_tree().change_scene_to_file("res://level_2.tscn")
-			is_transitioning = false
 		elif path.ends_with("level_2.tscn") or sname == "Level2":
 			get_tree().change_scene_to_file("res://level_3.tscn")
 
@@ -45,9 +62,17 @@ func die() -> void:
 		return
 	is_dead = true
 	
-	$Sprite2D.visible = false
-	$CollisionShape2D.set_deferred("disabled", true)
+	# Nonaktifkan collision seketika agar hit berikutnya diabaikan (hanya 1 kali hit per sesi)
+	if has_node("CollisionShape2D"):
+		$CollisionShape2D.set_deferred("disabled", true)
+	
 	set_physics_process(false)
+	
+	# Reset rotasi karakter menjadi 0 agar animasi death tampil tegak
+	rotation = 0.0
+	
+	# Mainkan animasi death
+	anim_sprite.play("death")
 	
 	var particles = CPUParticles2D.new()
 	particles.emitting = false
@@ -55,7 +80,7 @@ func die() -> void:
 	particles.lifetime = 0.8
 	particles.one_shot = true
 	particles.explosiveness = 1.0
-	particles.texture = $Sprite2D.texture
+	particles.texture = anim_sprite.sprite_frames.get_frame_texture(anim_sprite.animation, anim_sprite.frame)
 	particles.spread = 180.0
 	particles.gravity = Vector2.ZERO
 	particles.initial_velocity_min = 180.0
@@ -66,5 +91,6 @@ func die() -> void:
 	particles.global_position = global_position
 	particles.emitting = true
 	
-	await get_tree().create_timer(1.0).timeout
+	# Tunggu hingga animasi death selesai, lalu muat ulang level
+	await anim_sprite.animation_finished
 	get_tree().reload_current_scene()

@@ -14,6 +14,8 @@ func _ready() -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.has_method("die"):
+		if "is_dead" in body and body.is_dead:
+			return
 		body.die()
 	elif body.get_script() and body.get_script().resource_path == "res://Script/player_controller.gd":
 		get_tree().reload_current_scene()

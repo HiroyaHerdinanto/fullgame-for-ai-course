@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://bv30xfb88xwdm"]
+
+[ext_resource type="Script" uid="uid://jn5002n28quf" path="res://Script/main_menu.gd" id="1_menu_script"]
+[ext_resource type="Texture2D" uid="uid://bvteaev72ykx4" path="res://Asset/UI/Lanskap Es Beku Panorama Hening.png" id="2_bg"]
+[ext_resource type="Texture2D" uid="uid://j4w4mk5lsqka" path="res://Asset/UI/Logo Es Biru “This Blue Hell Again”.png" id="3_logo"]
+[ext_resource type="Texture2D" uid="uid://dim6qx05hve8u" path="res://Asset/UI/Tombol Play Es Kristal.png" id="4_btn"]
+[ext_resource type="Texture2D" uid="uid://d1nt200rbvtup" path="res://Asset/UI/Tombol Pengaturan Es Kristal.png" id="5_settings"]
+[ext_resource type="Texture2D" uid="uid://csctyobe2kayc" path="res://Asset/UI/Tombol Keluar Es Kristal.png" id="6_quit"]
+
+[node name="MainMenu" type="Control" unique_id=2084317171]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu_script")
+
+[node name="Background" type="TextureRect" parent="." unique_id=488810114]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+
+[node name="SnowParticles" type="CPUParticles2D" parent="." unique_id=1752091790]
+position = Vector2(576, -20)
+amount = 45
+lifetime = 6.0
+preprocess = 5.0
+emission_shape = 3
+emission_rect_extents = Vector2(600, 1)
+gravity = Vector2(15, 60)
+initial_velocity_min = 20.0
+initial_velocity_max = 50.0
+scale_amount_min = 3.0
+scale_amount_max = 7.0
+color = Color(0.85, 0.9, 1, 0.7)
+
+[node name="Logo" type="TextureRect" parent="." unique_id=654455344]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -260.0
+offset_right = 300.0
+offset_bottom = -60.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_logo")
+expand_mode = 4
+stretch_mode = 5
+
+[node name="PlayButton" type="TextureButton" parent="." unique_id=1834856201]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -132.0
+offset_top = -11.0
+offset_right = 124.56
+offset_bottom = 122.69
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("4_btn")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="SettingsButton" type="TextureButton" parent="." unique_id=1417410975]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -125.0
+offset_top = 90.0
+offset_right = 125.0
+offset_bottom = 190.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("5_settings")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="QuitButton" type="TextureButton" parent="." unique_id=1146998903]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -127.0
+offset_top = 168.0
+offset_right = 123.0
+offset_bottom = 268.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("6_quit")
+ignore_texture_size = true
+stretch_mode = 5

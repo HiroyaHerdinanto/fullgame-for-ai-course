@@ -1,34 +1,38 @@
 extends Area2D
 
+@onready var anim_sprite: AnimatedSprite2D = $AnimatedSprite2D
+
 func _ready() -> void:
 	body_entered.connect(_on_body_entered)
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.get_script() and body.get_script().resource_path == "res://Script/player_controller.gd":
-		# Sembunyikan sprite dan matikan collider seketika saat diambil
-		$Sprite2D.visible = false
+		# Matikan collider agar tidak terpanggil ganda
 		$CollisionShape2D.set_deferred("disabled", true)
 		
-		# Munculkan efek partikel ledakan kecil
+		# Mainkan animasi pickup (baris kedua dari spritesheet Bintang_Pickup.png)
+		anim_sprite.play("pickup")
+		
+		# Munculkan efek partikel ledakan kecil saat diambil
 		var particles = CPUParticles2D.new()
 		particles.emitting = false
-		particles.amount = 25
-		particles.lifetime = 0.6
+		particles.amount = 15
+		particles.lifetime = 0.4
 		particles.one_shot = true
 		particles.explosiveness = 1.0
-		particles.texture = $Sprite2D.texture
+		particles.texture = anim_sprite.sprite_frames.get_frame_texture("pickup", 0)
 		particles.spread = 180.0
 		particles.gravity = Vector2.ZERO
-		particles.initial_velocity_min = 100.0
-		particles.initial_velocity_max = 100.0
-		particles.scale_amount_min = 0.05
-		particles.scale_amount_max = 0.1
+		particles.initial_velocity_min = 140.0
+		particles.initial_velocity_max = 140.0
+		particles.scale_amount_min = 0.15
+		particles.scale_amount_max = 0.3
 		particles.color = Color(1, 0.9, 0.2)
 		particles.z_index = 10
 		get_parent().add_child(particles)
 		particles.global_position = global_position
 		particles.emitting = true
 		
-		# Tunggu hingga partikel selesai lalu hapus node star
-		await get_tree().create_timer(0.6).timeout
+		# Tunggu hingga animasi pickup selesai, lalu hapus node
+		await anim_sprite.animation_finished
 		queue_free()

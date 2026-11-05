@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://h8fckrx0aqey"]
+
+[ext_resource type="Script" uid="uid://2h6jt5pw1eu7" path="res://Script/settings.gd" id="1_settings_script"]
+[ext_resource type="Texture2D" uid="uid://sdo2ut22eosk" path="res://Asset/UI/Menu Pengaturan Es Berkilau.png" id="2_bg"]
+[ext_resource type="Texture2D" uid="uid://cjrwwkj4kppmy" path="res://Asset/UI/Ikon Centang Es Bersalju.png" id="3_check"]
+
+[node name="SettingsMenu" type="Control" unique_id=2113458031]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_settings_script")
+
+[node name="Background" type="TextureRect" parent="." unique_id=2088854082]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+
+[node name="MusicCheckbox" type="TextureButton" parent="." unique_id=472883124]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 186.19
+offset_top = -89.125
+offset_right = 303.74
+offset_bottom = 18.34967
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("3_check")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="SfxCheckbox" type="TextureButton" parent="." unique_id=1582236833]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 186.19
+offset_top = 40.0
+offset_right = 303.74
+offset_bottom = 147.47491
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("3_check")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="BackButton" type="TextureButton" parent="." unique_id=968892892]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -60.0
+offset_top = -140.0
+offset_right = 60.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 0
+texture_normal = ExtResource("3_check")
+ignore_texture_size = true
+stretch_mode = 5

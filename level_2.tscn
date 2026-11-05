@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://bru3g7r8f5xfi" path="res://Asset/Background/Lembar Peta Labirin Biru-Icy.png" id="1_hbghi"]
 [ext_resource type="PackedScene" uid="uid://x7t1kp2co1y8" path="res://Asset/Character/character.tscn" id="2_hn12h"]
 [ext_resource type="PackedScene" path="res://Asset/Character/saw_blade.tscn" id="3_sawbl"]
-[ext_resource type="PackedScene" path="res://Asset/Character/star.tscn" id="4_star"]
+[ext_resource type="PackedScene" uid="uid://devw6ijpuwi3c" path="res://Asset/Character/star.tscn" id="4_star"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hbghi"]
 texture = ExtResource("1_hbghi")
@@ -375,7 +375,7 @@ position = Vector2(208, 327)
 position = Vector2(427, 218)
 
 [node name="Star2" parent="." unique_id=1136046173 instance=ExtResource("4_star")]
-position = Vector2(728, 438)
+position = Vector2(624, 438)
 
 [node name="Star3" parent="." unique_id=672641435 instance=ExtResource("4_star")]
 position = Vector2(864, 328)
