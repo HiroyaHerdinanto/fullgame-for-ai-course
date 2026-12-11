@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://c4eqptgvimnk1" path="res://Script/player_controller.gd" id="1_xy4mv"]
 [ext_resource type="Texture2D" uid="uid://dq1h5bhy8oc6k" path="res://Asset/Character/Pinguin_Mati_TopDown.png" id="2_m4jau"]
 [ext_resource type="Texture2D" uid="uid://dchknc6dhpuqf" path="res://Asset/Character/SS_Pinguin_grid_wide_fade_right.png" id="2_xy4mv"]
+[ext_resource type="PackedScene" uid="uid://b3lig2ddycoe6" path="res://Asset/UI/pulse_bar.tscn" id="5_pulse_bar"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_y4b70"]
 atlas = ExtResource("2_m4jau")
@@ -186,6 +187,16 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_m4jau"]
 radius = 29.57
 
+[sub_resource type="Gradient" id="Gradient_m4jau"]
+offsets = PackedFloat32Array(0, 0.9880597)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_p6q33"]
+gradient = SubResource("Gradient_m4jau")
+fill = 1
+fill_from = Vector2(0.50427353, 0.52136755)
+fill_to = Vector2(0, 0.52136755)
+
 [node name="Character" type="CharacterBody2D" unique_id=1927801500]
 scale = Vector2(0.7, 0.7)
 script = ExtResource("1_xy4mv")
@@ -196,3 +207,23 @@ animation = &"walk"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=143390088]
 shape = SubResource("CircleShape2D_m4jau")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1315094356]
+zoom = Vector2(1.2, 1.2)
+
+[node name="UILayer" type="CanvasLayer" parent="." unique_id=827927050]
+
+[node name="PulseBar" parent="UILayer" unique_id=1303481936 instance=ExtResource("5_pulse_bar")]
+offset_left = 861.0
+offset_top = 791.0
+offset_right = 961.0
+offset_bottom = 891.0
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=309612924]
+position = Vector2(1.4285812, 0)
+scale = Vector2(-0.8236183, 0.77881134)
+color = Color(0.57254905, 1, 1, 1)
+shadow_enabled = true
+texture = SubResource("GradientTexture2D_p6q33")
+offset = Vector2(0.12, 0)
+texture_scale = 4.75

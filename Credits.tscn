@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dy87scqkfnxp2"]
+
+[ext_resource type="Script" uid="uid://dx4k61k7m6m6s" path="res://Script/info_panel.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://cfsmteegumugr" path="res://Asset/UI/Penuh/Credit_HD.png" id="2_obosj"]
+[ext_resource type="Texture2D" uid="uid://w6sdb2pa2d0l" path="res://Asset/UI/Tombol Kembali Es Bersalju.png" id="3_k2yj5"]
+
+[node name="Credits" type="CanvasLayer" unique_id=1936075602]
+process_mode = 3
+script = ExtResource("1_script")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2065303561]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(48.08, 27.08)
+color = Color(0.07058824, 0.07058824, 0.07058824, 0.38431373)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=913773183]
+position = Vector2(949, 524)
+scale = Vector2(0.41, 0.41)
+texture = ExtResource("2_obosj")
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1942419580]
+offset_left = 775.0
+offset_top = 558.0
+offset_right = 1125.0
+offset_bottom = 758.0
+texture_normal = ExtResource("3_k2yj5")
+ignore_texture_size = true
+stretch_mode = 5

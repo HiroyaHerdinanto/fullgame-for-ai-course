@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://caalj6p3mki0y"]
+
+[ext_resource type="Script" uid="uid://5gw65rnhcafm" path="res://Script/level_complete_panel.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://cvsvundnqnn3g" path="res://Asset/UI/LevelComp/level_complete_0_stars.png" id="2_0k5p5"]
+[ext_resource type="Texture2D" uid="uid://c1csb7elj85nm" path="res://Asset/UI/Tombol_Exit_256.png" id="3_cm17y"]
+[ext_resource type="Texture2D" uid="uid://ccdjetf1b2ugu" path="res://Asset/UI/Tombol_Retry_256.png" id="4_i7ao6"]
+[ext_resource type="Texture2D" uid="uid://c1dbjwk0eb3a0" path="res://Asset/UI/Tombol_Continue_256.png" id="5_lsg0q"]
+
+[node name="root" type="CanvasLayer" unique_id=412590531]
+script = ExtResource("1_script")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=507793996]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(48.08, 27.08)
+color = Color(0.07058824, 0.07058824, 0.07058824, 0.38431373)
+
+[node name="Panel" type="Control" parent="." unique_id=2097805811]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 6.0
+offset_top = -34.0
+offset_right = 6.0
+offset_bottom = -34.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.28, 1.28)
+
+[node name="Sprite2D" type="Sprite2D" parent="Panel" unique_id=1525282903]
+texture = ExtResource("2_0k5p5")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel" unique_id=345781420]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -196.0
+offset_top = 93.0
+offset_right = 580.0
+offset_bottom = 314.38
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+alignment = 1
+
+[node name="ExitButton" type="TextureButton" parent="Panel/HBoxContainer" unique_id=1359040534]
+layout_mode = 2
+texture_normal = ExtResource("3_cm17y")
+
+[node name="RetryButton" type="TextureButton" parent="Panel/HBoxContainer" unique_id=211024329]
+layout_mode = 2
+texture_normal = ExtResource("4_i7ao6")
+
+[node name="ContinueButton" type="TextureButton" parent="Panel/HBoxContainer" unique_id=426694751]
+layout_mode = 2
+texture_normal = ExtResource("5_lsg0q")

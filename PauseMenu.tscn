@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://b34lb15mp5uqd"]
+
+[ext_resource type="Script" uid="uid://bwt2u7chadwpv" path="res://Script/pause_menu.gd" id="1_pause_script"]
+[ext_resource type="Texture2D" uid="uid://gmujx0h2irs2" path="res://Asset/UI/Tombol_Pause_256.png" id="2_r2gvh"]
+[ext_resource type="Texture2D" uid="uid://dtdptuwuqc5pq" path="res://Asset/UI/Tombol_Setting_256.png" id="3_sev4g"]
+[ext_resource type="Texture2D" uid="uid://c1csb7elj85nm" path="res://Asset/UI/Tombol_Exit_256.png" id="4_04dm0"]
+[ext_resource type="Texture2D" uid="uid://bkieg5vopy4le" path="res://Asset/UI/Panel_Horizontal_Kosong.png" id="4_sev4g"]
+[ext_resource type="Texture2D" uid="uid://c1dbjwk0eb3a0" path="res://Asset/UI/Tombol_Continue_256.png" id="5_idhon"]
+[ext_resource type="Texture2D" uid="uid://ccdjetf1b2ugu" path="res://Asset/UI/Tombol_Retry_256.png" id="6_ntcl7"]
+
+[node name="PauseLayer" type="CanvasLayer" unique_id=81241344]
+process_mode = 3
+script = ExtResource("1_pause_script")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1658436840]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(48.08, 27.08)
+color = Color(0.07058824, 0.07058824, 0.07058824, 0.38431373)
+
+[node name="PauseButton" type="TextureButton" parent="." unique_id=1605090993]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 170.0
+offset_bottom = 170.0
+texture_normal = ExtResource("2_r2gvh")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="PausePanel" type="Control" parent="." unique_id=2010812040]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Overlay" type="ColorRect" parent="PausePanel" unique_id=1409455754]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5)
+
+[node name="SettingsButton" type="TextureButton" parent="PausePanel" unique_id=344914210]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -165.0
+offset_top = 20.0
+offset_right = -15.0
+offset_bottom = 170.0
+grow_horizontal = 0
+texture_normal = ExtResource("3_sev4g")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="VBoxContainer" type="HBoxContainer" parent="PausePanel" unique_id=1363136491]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -404.0
+offset_top = -186.5
+offset_right = 404.0
+offset_bottom = 186.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 55
+alignment = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="PausePanel/VBoxContainer" unique_id=418143914]
+self_modulate = Color(0.9515795, 0.95157963, 0.9515795, 1)
+position = Vector2(436.99994, 163.5)
+scale = Vector2(0.38, 0.54)
+texture = ExtResource("4_sev4g")
+
+[node name="ExitButton" type="TextureButton" parent="PausePanel/VBoxContainer" unique_id=156405068]
+layout_mode = 2
+texture_normal = ExtResource("4_04dm0")
+stretch_mode = 5
+
+[node name="ContinueButton" type="TextureButton" parent="PausePanel/VBoxContainer" unique_id=992579207]
+layout_mode = 2
+texture_normal = ExtResource("5_idhon")
+stretch_mode = 5
+
+[node name="RetryButton" type="TextureButton" parent="PausePanel/VBoxContainer" unique_id=744251714]
+layout_mode = 2
+texture_normal = ExtResource("6_ntcl7")
+stretch_mode = 5

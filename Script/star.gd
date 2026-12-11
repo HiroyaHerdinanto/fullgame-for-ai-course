@@ -7,6 +7,15 @@ func _ready() -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.get_script() and body.get_script().resource_path == "res://Script/player_controller.gd":
+		# Tambahkan hitungan bintang di GameManager dan batasi maksimal 3
+		GameManager.current_level_stars = min(GameManager.current_level_stars + 1, 3)
+		
+		# Putar SFX berurutan (Starsound1, Starsound2, Starsound3)
+		match GameManager.current_level_stars:
+			1: AudioManager.play_sfx("Star1")
+			2: AudioManager.play_sfx("Star2")
+			3: AudioManager.play_sfx("Star3")
+		
 		# Matikan collider agar tidak terpanggil ganda
 		$CollisionShape2D.set_deferred("disabled", true)
 		

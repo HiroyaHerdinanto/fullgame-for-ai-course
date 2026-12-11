@@ -8,38 +8,52 @@ var music_enabled: bool = true
 var sfx_enabled: bool = true
 
 func _ready() -> void:
-	music_checkbox.pressed.connect(_on_music_toggled)
-	sfx_checkbox.pressed.connect(_on_sfx_toggled)
-	back_button.pressed.connect(_on_back_pressed)
+	# Sinkronkan state dengan GameManager agar setting dari main menu dan
+	# pause menu selalu menunjukkan status yang sama.
+	music_enabled = GameManager.music_enabled
+	sfx_enabled = GameManager.sfx_enabled
+	
+	music_checkbox.pressed.connect(func(): _on_music_toggled(); AudioManager.play_sfx())
+	sfx_checkbox.pressed.connect(func(): _on_sfx_toggled(); AudioManager.play_sfx())
+	back_button.pressed.connect(func(): _on_back_pressed(); AudioManager.play_sfx())
 	
 	back_button.pivot_offset = back_button.size / 2.0
 	music_checkbox.pivot_offset = music_checkbox.size / 2.0
 	sfx_checkbox.pivot_offset = sfx_checkbox.size / 2.0
 	
 	update_checkbox_visuals()
+	back_button.modulate = Color(1.0, 1.0, 1.0, 1.0)
 	
 	for btn in [back_button, music_checkbox, sfx_checkbox]:
 		btn.mouse_entered.connect(func(): 
 			btn.scale = Vector2(1.05, 1.05)
-			btn.modulate = Color(1.2, 1.2, 1.2) if btn != music_checkbox and btn != sfx_checkbox else update_modulate(btn, true)
+			if btn == back_button:
+				btn.modulate = Color(1.3, 1.3, 1.3, 1.0) # Terang saat dihover
+			else:
+				btn.modulate = update_modulate(btn, true)
 		)
 		btn.mouse_exited.connect(func(): 
 			btn.scale = Vector2(1.0, 1.0)
-			update_checkbox_visuals()
+			if btn == back_button:
+				btn.modulate = Color(1.0, 1.0, 1.0, 1.0) # Normal saat keluar kursor
+			else:
+				update_checkbox_visuals()
 		)
 		btn.button_down.connect(func(): btn.scale = Vector2(0.95, 0.95))
 		btn.button_up.connect(func(): btn.scale = Vector2(1.05, 1.05))
 
 func _on_music_toggled() -> void:
 	music_enabled = !music_enabled
+	GameManager.music_enabled = music_enabled # Simpan status
+	AudioManager.update_audio_state() # Update BGM
 	update_checkbox_visuals()
 
 func _on_sfx_toggled() -> void:
 	sfx_enabled = !sfx_enabled
+	GameManager.sfx_enabled = sfx_enabled # Simpan status
 	update_checkbox_visuals()
 
 func update_checkbox_visuals() -> void:
-	# Aktif (terang/penuh), Nonaktif (redup/transparan)
 	music_checkbox.modulate = Color(1, 1, 1, 1) if music_enabled else Color(0.4, 0.4, 0.4, 0.5)
 	sfx_checkbox.modulate = Color(1, 1, 1, 1) if sfx_enabled else Color(0.4, 0.4, 0.4, 0.5)
 
@@ -51,4 +65,9 @@ func update_modulate(btn: TextureButton, hovered: bool) -> Color:
 		return Color(1, 1, 1, 1) if is_active else Color(0.4, 0.4, 0.4, 0.5)
 
 func _on_back_pressed() -> void:
-	get_tree().change_scene_to_file("res://main_menu.tscn")
+	# Jika ada jalur tersimpan, kembali ke sana. Jika tidak, kembali ke main menu.
+	if GameManager.return_scene_path != "":
+		get_tree().change_scene_to_file(GameManager.return_scene_path)
+		GameManager.return_scene_path = "" # Reset jalur setelah digunakan
+	else:
+		get_tree().change_scene_to_file("res://main_menu.tscn")

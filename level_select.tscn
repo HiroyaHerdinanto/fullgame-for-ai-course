@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://biubvwknjvjoc"]
+
+[ext_resource type="Script" uid="uid://cp5miqpb25hif" path="res://Script/level_select.gd" id="1_level_select"]
+[ext_resource type="Texture2D" uid="uid://bvteaev72ykx4" path="res://Asset/UI/Lanskap Es Beku Panorama Hening.png" id="2_bg"]
+[ext_resource type="Texture2D" uid="uid://w6sdb2pa2d0l" path="res://Asset/UI/Tombol Kembali Es Bersalju.png" id="3_back"]
+
+[node name="LevelSelect" type="Control" unique_id=933953031]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_level_select")
+
+[node name="Background" type="TextureRect" parent="." unique_id=859347860]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+
+[node name="BackButton" type="TextureButton" parent="." unique_id=1685781668]
+layout_mode = 1
+offset_top = -21.205
+offset_right = 400.0
+offset_bottom = 228.795
+texture_normal = ExtResource("3_back")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1262914669]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 200.00002
+offset_top = -123.0
+offset_right = -24.688965
+offset_bottom = 276.99963
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.92000186, 1)
+follow_focus = true
+horizontal_scroll_mode = 2
+vertical_scroll_mode = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer" unique_id=256249777]
+layout_mode = 2
+theme_override_constants/separation = 50
+alignment = 1

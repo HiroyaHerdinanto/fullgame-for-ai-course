@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://2h6jt5pw1eu7" path="res://Script/settings.gd" id="1_settings_script"]
 [ext_resource type="Texture2D" uid="uid://sdo2ut22eosk" path="res://Asset/UI/Menu Pengaturan Es Berkilau.png" id="2_bg"]
 [ext_resource type="Texture2D" uid="uid://cjrwwkj4kppmy" path="res://Asset/UI/Ikon Centang Es Bersalju.png" id="3_check"]
+[ext_resource type="Texture2D" uid="uid://w6sdb2pa2d0l" path="res://Asset/UI/Tombol Kembali Es Bersalju.png" id="4_back_btn"]
 
 [node name="SettingsMenu" type="Control" unique_id=2113458031]
 layout_mode = 3
@@ -30,10 +31,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 186.19
-offset_top = -89.125
-offset_right = 303.74
-offset_bottom = 18.34967
+offset_left = 301.0
+offset_top = 54.0
+offset_right = 601.0
+offset_bottom = 254.0
 grow_horizontal = 2
 grow_vertical = 2
 texture_normal = ExtResource("3_check")
@@ -47,10 +48,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 186.19
-offset_top = 40.0
-offset_right = 303.74
-offset_bottom = 147.47491
+offset_left = 301.0
+offset_top = -153.0
+offset_right = 601.0
+offset_bottom = 47.0
 grow_horizontal = 2
 grow_vertical = 2
 texture_normal = ExtResource("3_check")
@@ -59,17 +60,17 @@ stretch_mode = 5
 
 [node name="BackButton" type="TextureButton" parent="." unique_id=968892892]
 layout_mode = 1
-anchors_preset = 7
+anchors_preset = 8
 anchor_left = 0.5
-anchor_top = 1.0
+anchor_top = 0.5
 anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -60.0
-offset_top = -140.0
-offset_right = 60.0
-offset_bottom = -40.0
+anchor_bottom = 0.5
+offset_left = -213.0
+offset_top = 213.0
+offset_right = 225.47498
+offset_bottom = 513.0
 grow_horizontal = 2
-grow_vertical = 0
-texture_normal = ExtResource("3_check")
+grow_vertical = 2
+texture_normal = ExtResource("4_back_btn")
 ignore_texture_size = true
-stretch_mode = 5
+stretch_mode = 0

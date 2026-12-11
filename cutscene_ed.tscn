@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://w5bhnbsttsx6"]
+
+[ext_resource type="Script" path="res://cutscene_ed.gd" id="1_vbffh"]
+[ext_resource type="Texture2D" uid="uid://doryvj200iqok" path="res://Asset/UI/cutscene/End/Scene_01.png" id="2_5n2r0"]
+[ext_resource type="Texture2D" uid="uid://ciipsw2dvmsjd" path="res://Asset/UI/cutscene/End/Scene_02.png" id="3_r76xh"]
+[ext_resource type="Texture2D" uid="uid://bbx4excxrjco2" path="res://Asset/UI/cutscene/End/Scene_03.png" id="4_goexj"]
+[ext_resource type="Texture2D" uid="uid://dbudeimc2jskp" path="res://Asset/UI/cutscene/End/Scene_04.png" id="5_d7gri"]
+[ext_resource type="Texture2D" uid="uid://boaxjdfn1rnep" path="res://Asset/UI/cutscene/End/Scene_05.png" id="6_5lo27"]
+[ext_resource type="Texture2D" uid="uid://br61nwtkfaqkh" path="res://Asset/UI/cutscene/End/Scene_06.png" id="7_qodf2"]
+[ext_resource type="Texture2D" uid="uid://6ylr68n6yc6" path="res://Asset/UI/cutscene/End/Scene_07.png" id="8_uvh8e"]
+[ext_resource type="Texture2D" uid="uid://baj27vjig1ckb" path="res://Asset/UI/cutscene/End/Scene_08.png" id="9_fr7rs"]
+[ext_resource type="Texture2D" uid="uid://c1csb7elj85nm" path="res://Asset/UI/Tombol_Exit_256.png" id="10_3mrko"]
+
+[node name="CutsceneED" type="Control" unique_id=1608556752]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vbffh")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=962294697]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -691.0
+offset_top = -426.0
+offset_right = 966.0
+offset_bottom = 572.99
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.82, 0.82)
+
+[node name="TopRow" type="HBoxContainer" parent="VBoxContainer" unique_id=1152764014]
+layout_mode = 2
+alignment = 1
+
+[node name="Frame1" type="TextureRect" parent="VBoxContainer/TopRow" unique_id=1571922011]
+layout_mode = 2
+texture = ExtResource("2_5n2r0")
+stretch_mode = 3
+
+[node name="Frame2" type="TextureRect" parent="VBoxContainer/TopRow" unique_id=131217752]
+layout_mode = 2
+texture = ExtResource("3_r76xh")
+stretch_mode = 3
+
+[node name="Frame3" type="TextureRect" parent="VBoxContainer/TopRow" unique_id=627865670]
+layout_mode = 2
+texture = ExtResource("4_goexj")
+stretch_mode = 3
+
+[node name="Frame4" type="TextureRect" parent="VBoxContainer/TopRow" unique_id=590079050]
+layout_mode = 2
+texture = ExtResource("5_d7gri")
+stretch_mode = 3
+
+[node name="BottomRow" type="HBoxContainer" parent="VBoxContainer" unique_id=508241494]
+layout_mode = 2
+alignment = 1
+
+[node name="Frame5" type="TextureRect" parent="VBoxContainer/BottomRow" unique_id=711369142]
+layout_mode = 2
+texture = ExtResource("6_5lo27")
+stretch_mode = 3
+
+[node name="Frame6" type="TextureRect" parent="VBoxContainer/BottomRow" unique_id=1514293520]
+layout_mode = 2
+texture = ExtResource("7_qodf2")
+stretch_mode = 3
+
+[node name="Frame7" type="TextureRect" parent="VBoxContainer/BottomRow" unique_id=1538541109]
+layout_mode = 2
+texture = ExtResource("8_uvh8e")
+stretch_mode = 3
+
+[node name="Frame8" type="TextureRect" parent="VBoxContainer/BottomRow" unique_id=1613841779]
+layout_mode = 2
+texture = ExtResource("9_fr7rs")
+stretch_mode = 3
+
+[node name="ExitButton" type="TextureButton" parent="." unique_id=1604592422]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -73.0
+offset_top = 358.0
+offset_right = 77.0
+offset_bottom = 558.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("10_3mrko")
+ignore_texture_size = true
+stretch_mode = 5

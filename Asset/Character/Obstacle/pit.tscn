@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b4l4703d67f8p"]
+
+[ext_resource type="Script" path="res://Script/pit.gd" id="1_pit_script"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pjifu"]
+size = Vector2(100, 100)
+
+[node name="Pit" type="Area2D" unique_id=999833861]
+script = ExtResource("1_pit_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=470488762]
+shape = SubResource("RectangleShape2D_pjifu")
+debug_color = Color(0, 0.647, 0.256, 0.42)

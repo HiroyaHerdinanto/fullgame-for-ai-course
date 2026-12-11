@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://caalj6p3mki0y"]
+
+[ext_resource type="Script" uid="uid://5gw65rnhcafm" path="res://Script/level_complete_panel.gd" id="1_script"]
+
+[node name="root" type="CanvasLayer" unique_id=412590531]
+script = ExtResource("1_script")
+
+[node name="Panel" type="Panel" parent="." unique_id=2097805811]
+offset_left = 867.0
+offset_top = 474.0
+offset_right = 867.0
+offset_bottom = 474.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=213729385]
+layout_mode = 0
+
+[node name="ResultLabel" type="Label" parent="Panel/VBoxContainer" unique_id=781657876]
+layout_mode = 2
+text = "Level Complete!"
+
+[node name="ContinueButton" type="Button" parent="Panel/VBoxContainer" unique_id=1722081344]
+layout_mode = 2
+text = "Continue"
+
+[node name="RetryButton" type="Button" parent="Panel/VBoxContainer" unique_id=718192066]
+layout_mode = 2
+text = "Retry"
+
+[node name="ExitButton" type="Button" parent="Panel/VBoxContainer" unique_id=1994107291]
+layout_mode = 2
+text = "Exit"

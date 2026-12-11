@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dq2eosliht5y1"]
+
+[ext_resource type="Script" uid="uid://dx4k61k7m6m6s" path="res://Script/info_panel.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://xo07roqpnat0" path="res://Asset/UI/Penuh/HowToPlay_HD.png" id="2_t2toj"]
+[ext_resource type="Texture2D" uid="uid://w6sdb2pa2d0l" path="res://Asset/UI/Tombol Kembali Es Bersalju.png" id="3_2xw34"]
+
+[node name="HowToPlay" type="CanvasLayer" unique_id=915547558]
+process_mode = 3
+script = ExtResource("1_script")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=457857343]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(48.08, 27.08)
+color = Color(0.07058824, 0.07058824, 0.07058824, 0.38431373)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1568853440]
+position = Vector2(968, 521)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_t2toj")
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1239725554]
+offset_left = 814.0
+offset_top = 609.0
+offset_right = 1114.0
+offset_bottom = 859.0
+texture_normal = ExtResource("3_2xw34")
+ignore_texture_size = true
+stretch_mode = 5
