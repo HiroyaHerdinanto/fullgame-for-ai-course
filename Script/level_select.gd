@@ -58,21 +58,21 @@ func _ready() -> void:
 		level_buttons[i] = btn
 
 func _on_back_pressed() -> void:
-	get_tree().change_scene_to_file("res://main_menu.tscn")
+	get_tree().change_scene_to_file("res://Scene/main_menu.tscn")
 
 func _on_node_clicked(level_idx: int) -> void:
 	AudioManager.stop_bgm() # Pastikan BGM mati saat masuk ke level/cutscene dari level select
 	match level_idx:
-		0: get_tree().change_scene_to_file("res://cutscene.tscn")
-		1: get_tree().change_scene_to_file("res://level_0.tscn")
-		2: get_tree().change_scene_to_file("res://level_1.tscn")
-		3: get_tree().change_scene_to_file("res://level_2.tscn")
-		4: get_tree().change_scene_to_file("res://level_3.tscn")
-		5: get_tree().change_scene_to_file("res://level_4.tscn")
-		6: get_tree().change_scene_to_file("res://level_5.tscn")
-		7: get_tree().change_scene_to_file("level_6.tscn")
-		8: get_tree().change_scene_to_file("res://level_7.tscn")
-		9: get_tree().change_scene_to_file("res://level_8.tscn")
-		10: get_tree().change_scene_to_file("res://level_9.tscn")
-		11: get_tree().change_scene_to_file("res://level_10.tscn")
-		12: get_tree().change_scene_to_file("res://ending_cutscene.tscn")
+		0: get_tree().change_scene_to_file("res://Scene/cutscene.tscn")
+		1: get_tree().change_scene_to_file("res://Scene/level_0.tscn")
+		2: get_tree().change_scene_to_file("res://Scene/level_1.tscn")
+		3: get_tree().change_scene_to_file("res://Scene/level_2.tscn")
+		4: get_tree().change_scene_to_file("res://Scene/level_3.tscn")
+		5: get_tree().change_scene_to_file("res://Scene/level_4.tscn")
+		6: get_tree().change_scene_to_file("res://Scene/level_5.tscn")
+		7: get_tree().change_scene_to_file("res://Scene/level_6.tscn")
+		8: get_tree().change_scene_to_file("res://Scene/level_7.tscn")
+		9: get_tree().change_scene_to_file("res://Scene/level_8.tscn")
+		10: get_tree().change_scene_to_file("res://Scene/level_9.tscn")
+		11: get_tree().change_scene_to_file("res://Scene/level_10.tscn")
+		12: get_tree().change_scene_to_file("res://Scene/ending_cutscene.tscn")
