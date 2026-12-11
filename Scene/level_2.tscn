@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://c5lcuhr3y5w2g" path="res://Asset/Background/Level/Referensi_HD_Level_03.png" id="2_n7ypv"]
 [ext_resource type="PackedScene" path="res://Asset/Character/saw_blade.tscn" id="3_sawbl"]
 [ext_resource type="PackedScene" uid="uid://devw6ijpuwi3c" path="res://Asset/Character/star.tscn" id="4_star"]
-[ext_resource type="PackedScene" uid="uid://b34lb15mp5uqd" path="res://PauseMenu.tscn" id="5_pause_menu"]
+[ext_resource type="PackedScene" uid="uid://b34lb15mp5uqd" path="res://Scene/PauseMenu.tscn" id="5_pause_menu"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pjifu"]
 

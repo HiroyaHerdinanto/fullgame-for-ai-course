@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bj0hxxdp7wkpj"
-path="res://.godot/imported/Skill_El_Explosion_00009.png-0609daff5696183a4415f217e2fdc1db.ctex"
+uid="uid://brf8la13gxboe"
+path="res://.godot/imported/Ikon TBHA.png-5e74e4b2bab0b95f463b5cfbdd70080f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Skill_El_Explosion_00009.png"
-dest_files=["res://.godot/imported/Skill_El_Explosion_00009.png-0609daff5696183a4415f217e2fdc1db.ctex"]
+source_file="res://Asset/Ikon TBHA.png"
+dest_files=["res://.godot/imported/Ikon TBHA.png-5e74e4b2bab0b95f463b5cfbdd70080f.ctex"]
 
 [params]
 

@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://devw6ijpuwi3c" path="res://Asset/Character/star.tscn" id="4_o6l31"]
 [ext_resource type="Texture2D" uid="uid://cwlj60d3bwvi0" path="res://Asset/Character/Obstacle/Icicle_Gantung_L.png" id="5_ms1hu"]
 [ext_resource type="Texture2D" uid="uid://dkuxlhw0je6fu" path="res://Asset/Character/Obstacle/Icicle_Gantung_M.png" id="6_ddlhw"]
-[ext_resource type="PackedScene" uid="uid://b34lb15mp5uqd" path="res://PauseMenu.tscn" id="6_h6j53"]
+[ext_resource type="PackedScene" uid="uid://b34lb15mp5uqd" path="res://Scene/PauseMenu.tscn" id="6_h6j53"]
 [ext_resource type="Texture2D" uid="uid://cchabanmmg7gd" path="res://Asset/Character/Obstacle/Icicle_Tegak_S.png" id="7_w53co"]
 [ext_resource type="Texture2D" uid="uid://coek83e6gd2ma" path="res://Asset/Character/Obstacle/Icicle_Gantung_XL.png" id="8_6muk6"]
 [ext_resource type="Texture2D" uid="uid://b6o86xrw4s4b6" path="res://Asset/Character/Obstacle/Icicle_Tegak_L.png" id="9_ebxmt"]

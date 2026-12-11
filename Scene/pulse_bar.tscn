@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://b3lig2ddycoe6"]
+
+[ext_resource type="Texture2D" uid="uid://bywj8r681inua" path="res://Asset/UI/bottom.png" id="1_npnyd"]
+[ext_resource type="Texture2D" uid="uid://dbr3xl64hgrx4" path="res://Asset/UI/upper.png" id="2_ewfwa"]
+[ext_resource type="Script" uid="uid://pesx2dcmjkai" path="res://Script/pulse_bar.gd" id="3_wn3h1"]
+[ext_resource type="Texture2D" uid="uid://d0ldgqjuxyoyq" path="res://Other/Tx_Glow_00000.png" id="4_hvvtu"]
+[ext_resource type="Texture2D" uid="uid://bbj38adp8caub" path="res://Asset/UI/IcePulse_Ikon.png" id="5_504ml"]
+
+[node name="PulseBar" type="TextureProgressBar" unique_id=1303481936]
+offset_right = 100.0
+offset_bottom = 100.0
+scale = Vector2(2, 2)
+fill_mode = 5
+nine_patch_stretch = true
+texture_under = ExtResource("1_npnyd")
+texture_progress = ExtResource("2_ewfwa")
+script = ExtResource("3_wn3h1")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1977839127]
+modulate = Color(0.34117648, 1, 1, 1)
+self_modulate = Color(1, 1, 1, 0.42745098)
+position = Vector2(51, 49)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("4_hvvtu")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1003824476]
+position = Vector2(49.66668, 51.000015)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("5_504ml")

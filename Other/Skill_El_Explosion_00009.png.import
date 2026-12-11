@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dl0612yo1htx1"
-path="res://.godot/imported/TBHA.apple-touch-icon.png-8e944a6d016bc3a100b9c855d4fd519b.ctex"
+uid="uid://bj0hxxdp7wkpj"
+path="res://.godot/imported/Skill_El_Explosion_00009.png-6a03ca2e3c85e5b31079ffb2cc52d6ab.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://TBHA.apple-touch-icon.png"
-dest_files=["res://.godot/imported/TBHA.apple-touch-icon.png-8e944a6d016bc3a100b9c855d4fd519b.ctex"]
+source_file="res://Other/Skill_El_Explosion_00009.png"
+dest_files=["res://.godot/imported/Skill_El_Explosion_00009.png-6a03ca2e3c85e5b31079ffb2cc52d6ab.ctex"]
 
 [params]
 

@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://devw6ijpuwi3c" path="res://Asset/Character/star.tscn" id="3_yxwl1"]
 [ext_resource type="PackedScene" uid="uid://b4l4703d67f8p" path="res://Asset/Character/Obstacle/pit.tscn" id="4_ugxsx"]
 [ext_resource type="PackedScene" path="res://Asset/Character/Obstacle/spike_animated.tscn" id="4_yxwl1"]
-[ext_resource type="PackedScene" uid="uid://b34lb15mp5uqd" path="res://PauseMenu.tscn" id="5_yxwl1"]
+[ext_resource type="PackedScene" uid="uid://b34lb15mp5uqd" path="res://Scene/PauseMenu.tscn" id="5_yxwl1"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_mix47"]
 load_path = "res://.godot/imported/Lantai Gua Es Biru Berkilau.png-7bddf5aca262d7a056e2da69d7db7de7.ctex"

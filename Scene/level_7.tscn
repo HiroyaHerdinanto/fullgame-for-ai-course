@@ -3,11 +3,11 @@
 [ext_resource type="Texture2D" uid="uid://b36l5iw8yt3tp" path="res://Asset/Background/Level_12.png" id="1_nak3m"]
 [ext_resource type="PackedScene" uid="uid://x7t1kp2co1y8" path="res://Asset/Character/character.tscn" id="2_4ryn0"]
 [ext_resource type="PackedScene" path="res://Asset/Character/saw_blade.tscn" id="3_12rt6"]
-[ext_resource type="PackedScene" uid="uid://dqrsvs3ln03r8" path="res://teleporter.tscn" id="4_0wqyy"]
+[ext_resource type="PackedScene" uid="uid://dqrsvs3ln03r8" path="res://Scene/teleporter.tscn" id="4_0wqyy"]
 [ext_resource type="PackedScene" uid="uid://devw6ijpuwi3c" path="res://Asset/Character/star.tscn" id="4_w0fgk"]
 [ext_resource type="PackedScene" uid="uid://b4l4703d67f8p" path="res://Asset/Character/Obstacle/pit.tscn" id="5_4ryn0"]
 [ext_resource type="PackedScene" path="res://Asset/Character/Obstacle/spike_animated.tscn" id="6_12rt6"]
-[ext_resource type="PackedScene" uid="uid://b34lb15mp5uqd" path="res://PauseMenu.tscn" id="7_w0fgk"]
+[ext_resource type="PackedScene" uid="uid://b34lb15mp5uqd" path="res://Scene/PauseMenu.tscn" id="7_w0fgk"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0wqyy"]
 load_path = "res://.godot/imported/Lantai Gua Es Biru Berkilau.png-7bddf5aca262d7a056e2da69d7db7de7.ctex"

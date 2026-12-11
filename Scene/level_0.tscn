@@ -9,7 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://coek83e6gd2ma" path="res://Asset/Character/Obstacle/Icicle_Gantung_XL.png" id="5_ryq82"]
 [ext_resource type="Texture2D" uid="uid://b6o86xrw4s4b6" path="res://Asset/Character/Obstacle/Icicle_Tegak_L.png" id="6_bugp2"]
 [ext_resource type="Texture2D" uid="uid://c4m0b7ps5irvn" path="res://Asset/Character/Obstacle/Icicle_Tegak_M.png" id="7_t2grt"]
-[ext_resource type="PackedScene" uid="uid://b34lb15mp5uqd" path="res://PauseMenu.tscn" id="10_08q8e"]
+[ext_resource type="PackedScene" uid="uid://b34lb15mp5uqd" path="res://Scene/PauseMenu.tscn" id="10_08q8e"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_v6xcw"]
 load_path = "res://.godot/imported/Referensi_HD_Level_01.png-43f3dd5872ee903612d1ca8279e1e5d8.ctex"

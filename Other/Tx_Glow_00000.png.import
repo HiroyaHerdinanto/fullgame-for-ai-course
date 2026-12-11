@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dsmomsuefvk3y"
-path="res://.godot/imported/Tx_Flare_Ring_00000.png-1979a57555377ca6bcae0da1fde86cea.ctex"
+uid="uid://d0ldgqjuxyoyq"
+path="res://.godot/imported/Tx_Glow_00000.png-83413ea4881294c1f0b05e35cf489909.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Tx_Flare_Ring_00000.png"
-dest_files=["res://.godot/imported/Tx_Flare_Ring_00000.png-1979a57555377ca6bcae0da1fde86cea.ctex"]
+source_file="res://Other/Tx_Glow_00000.png"
+dest_files=["res://.godot/imported/Tx_Glow_00000.png-83413ea4881294c1f0b05e35cf489909.ctex"]
 
 [params]
 

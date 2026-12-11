@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dm74ujq7i22wk" path="res://Asset/Background/Level_02.png" id="2_c8stx"]
 [ext_resource type="PackedScene" uid="uid://x7t1kp2co1y8" path="res://Asset/Character/character.tscn" id="2_l45re"]
 [ext_resource type="PackedScene" uid="uid://devw6ijpuwi3c" path="res://Asset/Character/star.tscn" id="4_aqy51"]
-[ext_resource type="PackedScene" uid="uid://b34lb15mp5uqd" path="res://PauseMenu.tscn" id="5_c8stx"]
+[ext_resource type="PackedScene" uid="uid://b34lb15mp5uqd" path="res://Scene/PauseMenu.tscn" id="5_c8stx"]
 [ext_resource type="PackedScene" path="res://Asset/Character/Obstacle/spike_animated.tscn" id="6_c8stx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pjifu"]

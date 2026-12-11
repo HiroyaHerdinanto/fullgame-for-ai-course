@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dbpxcwxhbyccc"
-path="res://.godot/imported/TBHA.icon.png-1241fe2529a42b262ac16b401a550ac8.ctex"
+uid="uid://bbtp8in3gidi7"
+path="res://.godot/imported/Tx_Twirl_00000.png-4ab75d77ff979eb5197d9c66bfdda0b2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://TBHA.icon.png"
-dest_files=["res://.godot/imported/TBHA.icon.png-1241fe2529a42b262ac16b401a550ac8.ctex"]
+source_file="res://Other/Tx_Twirl_00000.png"
+dest_files=["res://.godot/imported/Tx_Twirl_00000.png-4ab75d77ff979eb5197d9c66bfdda0b2.ctex"]
 
 [params]
 

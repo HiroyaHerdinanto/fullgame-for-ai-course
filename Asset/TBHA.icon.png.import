@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c7s88h46w85tb"
-path="res://.godot/imported/TBHA.png-f1cec491c36e095579ae6298dd031a56.ctex"
+uid="uid://dbpxcwxhbyccc"
+path="res://.godot/imported/TBHA.icon.png-e54d8e994d7581f191b22b6d36d05894.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://TBHA.png"
-dest_files=["res://.godot/imported/TBHA.png-f1cec491c36e095579ae6298dd031a56.ctex"]
+source_file="res://Asset/TBHA.icon.png"
+dest_files=["res://.godot/imported/TBHA.icon.png-e54d8e994d7581f191b22b6d36d05894.ctex"]
 
 [params]
 

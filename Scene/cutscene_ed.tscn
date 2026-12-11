@@ -1,15 +1,14 @@
 [gd_scene format=3 uid="uid://w5bhnbsttsx6"]
 
-[ext_resource type="Script" path="res://cutscene_ed.gd" id="1_vbffh"]
-[ext_resource type="Texture2D" uid="uid://doryvj200iqok" path="res://Asset/UI/cutscene/End/Scene_01.png" id="2_5n2r0"]
-[ext_resource type="Texture2D" uid="uid://ciipsw2dvmsjd" path="res://Asset/UI/cutscene/End/Scene_02.png" id="3_r76xh"]
-[ext_resource type="Texture2D" uid="uid://bbx4excxrjco2" path="res://Asset/UI/cutscene/End/Scene_03.png" id="4_goexj"]
-[ext_resource type="Texture2D" uid="uid://dbudeimc2jskp" path="res://Asset/UI/cutscene/End/Scene_04.png" id="5_d7gri"]
-[ext_resource type="Texture2D" uid="uid://boaxjdfn1rnep" path="res://Asset/UI/cutscene/End/Scene_05.png" id="6_5lo27"]
-[ext_resource type="Texture2D" uid="uid://br61nwtkfaqkh" path="res://Asset/UI/cutscene/End/Scene_06.png" id="7_qodf2"]
-[ext_resource type="Texture2D" uid="uid://6ylr68n6yc6" path="res://Asset/UI/cutscene/End/Scene_07.png" id="8_uvh8e"]
-[ext_resource type="Texture2D" uid="uid://baj27vjig1ckb" path="res://Asset/UI/cutscene/End/Scene_08.png" id="9_fr7rs"]
-[ext_resource type="Texture2D" uid="uid://c1csb7elj85nm" path="res://Asset/UI/Tombol_Exit_256.png" id="10_3mrko"]
+[ext_resource type="Texture2D" uid="uid://doryvj200iqok" path="res://Asset/UI/cutscene/End/Scene_01.png" id="1_c1t8c"]
+[ext_resource type="Texture2D" uid="uid://ciipsw2dvmsjd" path="res://Asset/UI/cutscene/End/Scene_02.png" id="2_2qnks"]
+[ext_resource type="Texture2D" uid="uid://bbx4excxrjco2" path="res://Asset/UI/cutscene/End/Scene_03.png" id="3_ag6kb"]
+[ext_resource type="Texture2D" uid="uid://dbudeimc2jskp" path="res://Asset/UI/cutscene/End/Scene_04.png" id="4_cs0f1"]
+[ext_resource type="Texture2D" uid="uid://boaxjdfn1rnep" path="res://Asset/UI/cutscene/End/Scene_05.png" id="5_b53jt"]
+[ext_resource type="Texture2D" uid="uid://br61nwtkfaqkh" path="res://Asset/UI/cutscene/End/Scene_06.png" id="6_q6xks"]
+[ext_resource type="Texture2D" uid="uid://6ylr68n6yc6" path="res://Asset/UI/cutscene/End/Scene_07.png" id="7_hl6xd"]
+[ext_resource type="Texture2D" uid="uid://baj27vjig1ckb" path="res://Asset/UI/cutscene/End/Scene_08.png" id="8_qgx7i"]
+[ext_resource type="Texture2D" uid="uid://c1csb7elj85nm" path="res://Asset/UI/Tombol_Exit_256.png" id="9_wdyyv"]
 
 [node name="CutsceneED" type="Control" unique_id=1608556752]
 layout_mode = 3
@@ -18,7 +17,6 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_vbffh")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=962294697]
 layout_mode = 1
@@ -41,22 +39,22 @@ alignment = 1
 
 [node name="Frame1" type="TextureRect" parent="VBoxContainer/TopRow" unique_id=1571922011]
 layout_mode = 2
-texture = ExtResource("2_5n2r0")
+texture = ExtResource("1_c1t8c")
 stretch_mode = 3
 
 [node name="Frame2" type="TextureRect" parent="VBoxContainer/TopRow" unique_id=131217752]
 layout_mode = 2
-texture = ExtResource("3_r76xh")
+texture = ExtResource("2_2qnks")
 stretch_mode = 3
 
 [node name="Frame3" type="TextureRect" parent="VBoxContainer/TopRow" unique_id=627865670]
 layout_mode = 2
-texture = ExtResource("4_goexj")
+texture = ExtResource("3_ag6kb")
 stretch_mode = 3
 
 [node name="Frame4" type="TextureRect" parent="VBoxContainer/TopRow" unique_id=590079050]
 layout_mode = 2
-texture = ExtResource("5_d7gri")
+texture = ExtResource("4_cs0f1")
 stretch_mode = 3
 
 [node name="BottomRow" type="HBoxContainer" parent="VBoxContainer" unique_id=508241494]
@@ -65,22 +63,22 @@ alignment = 1
 
 [node name="Frame5" type="TextureRect" parent="VBoxContainer/BottomRow" unique_id=711369142]
 layout_mode = 2
-texture = ExtResource("6_5lo27")
+texture = ExtResource("5_b53jt")
 stretch_mode = 3
 
 [node name="Frame6" type="TextureRect" parent="VBoxContainer/BottomRow" unique_id=1514293520]
 layout_mode = 2
-texture = ExtResource("7_qodf2")
+texture = ExtResource("6_q6xks")
 stretch_mode = 3
 
 [node name="Frame7" type="TextureRect" parent="VBoxContainer/BottomRow" unique_id=1538541109]
 layout_mode = 2
-texture = ExtResource("8_uvh8e")
+texture = ExtResource("7_hl6xd")
 stretch_mode = 3
 
 [node name="Frame8" type="TextureRect" parent="VBoxContainer/BottomRow" unique_id=1613841779]
 layout_mode = 2
-texture = ExtResource("9_fr7rs")
+texture = ExtResource("8_qgx7i")
 stretch_mode = 3
 
 [node name="ExitButton" type="TextureButton" parent="." unique_id=1604592422]
@@ -96,6 +94,6 @@ offset_right = 77.0
 offset_bottom = 558.0
 grow_horizontal = 2
 grow_vertical = 2
-texture_normal = ExtResource("10_3mrko")
+texture_normal = ExtResource("9_wdyyv")
 ignore_texture_size = true
 stretch_mode = 5

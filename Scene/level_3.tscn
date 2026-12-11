@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://x7t1kp2co1y8" path="res://Asset/Character/character.tscn" id="2_j8bo8"]
 [ext_resource type="PackedScene" path="res://Asset/Character/saw_blade.tscn" id="3_1jdk1"]
 [ext_resource type="PackedScene" uid="uid://devw6ijpuwi3c" path="res://Asset/Character/star.tscn" id="4_star3"]
-[ext_resource type="PackedScene" uid="uid://b34lb15mp5uqd" path="res://PauseMenu.tscn" id="5_6p2dc"]
+[ext_resource type="PackedScene" uid="uid://b34lb15mp5uqd" path="res://Scene/PauseMenu.tscn" id="5_6p2dc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pjifu"]
 size = Vector2(20, 18.846138)

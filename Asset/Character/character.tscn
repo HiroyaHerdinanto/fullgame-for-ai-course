@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://c4eqptgvimnk1" path="res://Script/player_controller.gd" id="1_xy4mv"]
 [ext_resource type="Texture2D" uid="uid://dq1h5bhy8oc6k" path="res://Asset/Character/Pinguin_Mati_TopDown.png" id="2_m4jau"]
 [ext_resource type="Texture2D" uid="uid://dchknc6dhpuqf" path="res://Asset/Character/SS_Pinguin_grid_wide_fade_right.png" id="2_xy4mv"]
-[ext_resource type="PackedScene" uid="uid://b3lig2ddycoe6" path="res://Asset/UI/pulse_bar.tscn" id="5_pulse_bar"]
+[ext_resource type="PackedScene" uid="uid://b3lig2ddycoe6" path="res://Scene/pulse_bar.tscn" id="5_pulse_bar"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_y4b70"]
 atlas = ExtResource("2_m4jau")
