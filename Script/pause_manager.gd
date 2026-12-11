@@ -1,6 +1,6 @@
 extends Node
 
-var pause_menu_scene = preload("res://PauseMenu.tscn")
+var pause_menu_scene = preload("res://Scene/PauseMenu.tscn")
 var pause_menu_instance = null
 
 func _ready() -> void:

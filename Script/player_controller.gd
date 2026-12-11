@@ -112,12 +112,12 @@ func _physics_process(delta: float) -> void:
 		GameManager.just_unlocked_level = current_level
 		
 		# Cek apakah file level berikutnya ada
-		var next_scene_path = "res://level_%d.tscn" % next_level
+		var next_scene_path = "res://Scene/level_%d.tscn" % next_level
 		
 		# Tampilkan panel level complete berdasarkan bintang yang dikumpulkan player di level ini
 		var earned_stars = GameManager.current_level_stars
 		
-		var panel_scene = preload("res://Asset/UI/level_complete_panel.tscn")
+		var panel_scene = preload("res://Scene/level_complete_panel.tscn")
 		var panel = panel_scene.instantiate()
 		get_tree().current_scene.add_child(panel)
 		
@@ -153,7 +153,7 @@ func trigger_ice_pulse() -> void:
 	
 	# 2. Ring Echo (Muncul bersamaan dengan flash)
 	var ring = Sprite2D.new()
-	ring.texture = preload("res://Skill_El_Explosion_00009.png")
+	ring.texture = preload("res://Other/Skill_El_Explosion_00009.png")
 	ring.material = CanvasItemMaterial.new()
 	ring.material.blend_mode = CanvasItemMaterial.BLEND_MODE_ADD
 	# Menggunakan nilai warna > 1.0 untuk efek glow/bloom yang intens

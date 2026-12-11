@@ -29,11 +29,11 @@ func _ready() -> void:
 
 
 func _on_info_pressed() -> void:
-	var scene = preload("res://HowToPlay.tscn").instantiate()
+	var scene = preload("res://Scene/HowToPlay.tscn").instantiate()
 	get_tree().root.add_child(scene)
 
 func _on_profile_pressed() -> void:
-	var scene = preload("res://Credits.tscn").instantiate()
+	var scene = preload("res://Scene/Credits.tscn").instantiate()
 	get_tree().root.add_child(scene)
 
 
@@ -50,13 +50,13 @@ func _on_play_pressed() -> void:
 	# langsung ke level_select. Jika belum, putar cutscene.
 	AudioManager.stop_bgm() # Matikan BGM saat masuk game
 	if GameManager.cutscene_watched:
-		get_tree().change_scene_to_file("res://level_select.tscn")
+		get_tree().change_scene_to_file("res://Scene/level_select.tscn")
 	else:
-		get_tree().change_scene_to_file("res://cutscene.tscn")
+		get_tree().change_scene_to_file("res://Scene/cutscene.tscn")
 
 
 func _on_settings_pressed() -> void:
-	get_tree().change_scene_to_file("res://settings.tscn")
+	get_tree().change_scene_to_file("res://Scene/settings.tscn")
 
 func _on_quit_pressed() -> void:
 	get_tree().quit()

@@ -67,14 +67,14 @@ func _on_continue_pressed() -> void:
 	var current_level = file_name.replace("level_", "").replace(".tscn", "").to_int()
 	var next_level = current_level + 1
 	
-	var next_scene_path = "res://level_%d.tscn" % next_level
+	var next_scene_path = "res://Scene/level_%d.tscn" % next_level
 	if ResourceLoader.exists(next_scene_path):
 		get_tree().change_scene_to_file(next_scene_path)
 	elif current_level >= 10:
 		# Setelah level 10 selesai, tampilkan cutscene ending.
-		get_tree().change_scene_to_file("res://ending_cutscene.tscn")
+		get_tree().change_scene_to_file("res://Scene/ending_cutscene.tscn")
 	else:
-		get_tree().change_scene_to_file("res://level_select.tscn")
+		get_tree().change_scene_to_file("res://Scene/level_select.tscn")
 	queue_free()
 
 func _on_retry_pressed() -> void:
@@ -88,5 +88,5 @@ func _on_exit_pressed() -> void:
 	get_tree().paused = false
 	GameManager.saved_pulse_timer = 0.0
 	GameManager.saved_pulse_ready = true
-	get_tree().change_scene_to_file("res://level_select.tscn")
+	get_tree().change_scene_to_file("res://Scene/level_select.tscn")
 	queue_free()

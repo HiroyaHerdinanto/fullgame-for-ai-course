@@ -69,11 +69,11 @@ func _on_settings_pressed() -> void:
 	GameManager.return_scene_path = get_tree().current_scene.scene_file_path
 	GameManager.return_to_pause = true # Flag khusus
 	get_tree().paused = false
-	get_tree().change_scene_to_file("res://settings.tscn")
+	get_tree().change_scene_to_file("res://Scene/settings.tscn")
 
 func _on_exit_pressed() -> void:
 	get_tree().paused = false
 	# Reset pulse agar penuh saat memulai level baru nanti
 	GameManager.saved_pulse_timer = 0.0
 	GameManager.saved_pulse_ready = true
-	get_tree().change_scene_to_file("res://level_select.tscn")
+	get_tree().change_scene_to_file("res://Scene/level_select.tscn")

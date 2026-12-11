@@ -45,7 +45,7 @@ func _on_play_pressed() -> void:
 	GameManager.cutscene_watched = true
 	if GameManager.max_unlocked_level < 0:
 		GameManager.max_unlocked_level = 0
-	get_tree().change_scene_to_file("res://level_0.tscn")
+	get_tree().change_scene_to_file("res://Scene/level_0.tscn")
 
 func _on_mouse_entered(btn: TextureButton) -> void:
 	btn.scale = Vector2(1.05, 1.05)

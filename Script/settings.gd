@@ -70,4 +70,4 @@ func _on_back_pressed() -> void:
 		get_tree().change_scene_to_file(GameManager.return_scene_path)
 		GameManager.return_scene_path = "" # Reset jalur setelah digunakan
 	else:
-		get_tree().change_scene_to_file("res://main_menu.tscn")
+		get_tree().change_scene_to_file("res://Scene/main_menu.tscn")
